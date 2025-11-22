@@ -1,0 +1,13 @@
+<div class="container">
+  <div class="videos">
+    <video #localVideo autoplay muted playsinline class="local"></video>
+    <video #remoteVideo autoplay playsinline class="remote"></video>
+  </div>
+
+  <div class="controls">
+    <button (click)="startLocal()">Start Camera</button>
+    <button (click)="connect()">Connect Signaling</button>
+    <button (click)="call()">Call (Offer)</button>
+    <button (click)="hangup()">Hang Up</button>
+  </div>
+</div>
